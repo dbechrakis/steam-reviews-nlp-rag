@@ -1,10 +1,10 @@
 # Packages pinned below match requirements-api.txt, the serving environment that the retrieval gate tests.
 # The rest of the research stack for the notebooks is not pinned because the environment that produced the recorded notebook results was not saved.
 -e .
-torch==2.6.0
+torch==2.12.1
 faiss-cpu==1.10.0
-sentence-transformers==4.1.0
-transformers==4.51.3
+sentence-transformers==5.6.0
+transformers==5.10.1
 datasets
 scikit-learn
 pandas==2.2.3
