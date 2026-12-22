@@ -6,7 +6,6 @@ between the two. Heavy model imports happen at startup, not at import, which kee
 contract tests free of torch and model downloads.
 """
 
-import json
 import logging
 import os
 import threading
@@ -41,16 +40,10 @@ class Backend(Protocol):
 
 
 def load_default_backend() -> Backend:
-    """Verify the pinned artifacts, load the index and warm both models."""
-    from steam_review_rag.artifacts import ensure_artifacts
-    from steam_review_rag.retrieval import SteamReviewRAG
+    """Load the pinned index and warm both models."""
+    from steam_review_rag.serving import load_serving_backend
 
-    ensure_artifacts(PROJECT_DIR)
-    backend = SteamReviewRAG.load(PROJECT_DIR)
-    # Serve the exact model revisions the retrieval benchmark (and its CI gate) measured.
-    benchmark = PROJECT_DIR / "evaluation" / "benchmark.json"
-    if benchmark.exists():
-        backend.config.update(json.loads(benchmark.read_text())["model_revisions"])
+    backend = load_serving_backend(PROJECT_DIR)
     backend.retrieve_and_rerank("warm up the encoder and reranker", 1)
     return backend
 
