@@ -8,6 +8,8 @@
 
 [![The explorer answering with cited player reviews](outputs/figures/live_app_gpt_oss.png)](https://dbechrakis-steam-explorer.streamlit.app/)
 
+The live explorer runs on free hosting and sleeps when nobody uses it. If it shows a wake-up button, press it and allow about a minute.
+
 ## Results
 
 - **Sentiment:** fine-tuned DistilBERT reaches **0.887 macro F1** (92.9% accuracy) on games it never saw in training, ahead of TF-IDF, Word2Vec and Sentence-BERT.
