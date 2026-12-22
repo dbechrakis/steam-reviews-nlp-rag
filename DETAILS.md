@@ -186,6 +186,7 @@ A change that makes search worse cannot merge silently.
 - Artifacts are pinned to a fixed source revision and validated by size and checksum.
 - Corpus schema and FAISS row counts are checked before retrieval.
 - Questions are limited to 600 characters with a five-second per-session cooldown.
+- The app and the API each make at most 200 answer calls a day (`ANSWER_DAILY_LIMIT`), and a repeated question gets its stored answer. The count is in memory, so a restart starts it again. After the limit, search still works.
 - Visitors cannot provide or view the server-side API key.
 - Provider exception details are converted to allow-listed diagnostics.
 - CI validates notebook structure, saved result arithmetic, Python syntax, artifact checks, prompts, and failure messages.
