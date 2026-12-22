@@ -9,6 +9,7 @@ import pandas as pd
 try:
     from fastapi.testclient import TestClient
 
+    from steam_review_rag.answer_guard import AnswerGuard
     from steam_review_rag.api import MAX_EVIDENCE, create_app
 except ImportError as error:  # API extras are optional for the notebook environment.
     if os.environ.get("CI"):
@@ -114,6 +115,17 @@ class ApiTests(unittest.TestCase):
         self.assertEqual(body["generation_status"], "failed")
         self.assertNotIn("secret", body["diagnostic"])
         self.assertTrue(body["evidence"])
+
+    def test_answers_stop_at_the_daily_limit_and_the_evidence_stays(self):
+        self.context.app.state.answer_guard = AnswerGuard(daily_limit=1)
+        with mock.patch.dict(os.environ, {"GROQ_API_KEY": "test-key"}):
+            first, repeated, second = (
+                self.client.post("/answer", json={"question": q}).json()
+                for q in ("calm game after work", "Calm game  after work", "fast combat")
+            )
+        self.assertEqual([r["generation_status"] for r in (first, repeated, second)], ["generated", "generated", "daily_limit"])
+        self.assertIsNone(second["answer"])
+        self.assertTrue(second["evidence"])
 
     def test_invalid_requests_are_rejected(self):
         for payload in [{"question": "   "}, {"question": "x" * 601},
