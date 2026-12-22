@@ -30,6 +30,23 @@ The runner downloads/validates the pinned original artifacts, pins both model re
 
 Source-anchor recovery is intentionally a narrow diagnostic and can be low even when good alternative evidence is retrieved. This benchmark is source-informed and game-balanced rather than representative of live user traffic. Five comparisons per split give limited precision for subgroup estimates. Results do not establish current game quality, model factuality, sentiment accuracy or commercial impact.
 
+## Would plain keyword search do as well?
+
+On this benchmark, yes. [`scripts/compare_keyword_search.py`](../scripts/compare_keyword_search.py) gives each method 20 candidates and the same cross-encoder, which keeps five. The hybrid merges the semantic and keyword candidates by rank. Nothing was tuned: BM25 and the merge use their usual constants. Each cell is target-game precision@5 / coverage@5. The 10 questions about unavailable facts have no target and are left out.
+
+| Questions | Semantic, as deployed | Keyword (BM25) | Hybrid |
+|---|---|---|---|
+| One named game (20) | 93.0% / 95.0% | 92.0% / 100.0% | 93.0% / 100.0% |
+| A topic in one game (40) | 96.5% / 100.0% | 97.0% / 100.0% | 97.5% / 100.0% |
+| Two games compared (10) | 84.0% / 85.0% | 84.0% / 75.0% | 80.0% / 85.0% |
+| All (70) | 93.7% / 96.4% | 93.7% / 96.4% | 93.7% / 97.9% |
+
+- Against the deployed search, precision changes by −2.0 to +2.0 points with keywords and −1.4 to +1.7 points with the hybrid (95% intervals over questions). Both include zero, so the live search was not changed.
+- Every one of these questions names its game, which is the easy case for keywords. The benchmark has no question such as "a relaxing farming game after work", where the words of the review and of the question differ. It therefore does not show what the embeddings add. That needs new questions with relevance labels.
+- The known source review stays hard to find. It is among the 20 candidates for 2 of 40 topic questions with semantic search and 3 of 40 with either alternative.
+
+[Summary](../outputs/evaluation/keyword-v1/summary.json) · [Per-question records](../outputs/evaluation/keyword-v1/per_query.json)
+
 ## Answer generation and human adjudication
 
 The baseline run (`baseline-v1`) is retrieval-only. **It does not measure GPT-OSS claim support, citation correctness or abstention.** The generated run and its LLM-judged results are further down. No server-side Groq credential is available to this checkout.
@@ -59,7 +76,7 @@ The [Answer evaluation workflow](../.github/workflows/answer-eval.yml) runs both
 |---|---|
 | Supported rate | Claims labelled supported over all claims, with a bootstrap interval that resamples answers |
 | Cited claims correct | Among claims that carry a citation, the share that are supported and cite at least one review the judge named as support |
-| Judge abstain flag | The judge's own call on whether an answer declines. It has been wrong when checked by hand, so it is not reported as an abstention rate |
+| Judge abstain flag | The judge's own call on whether an answer declines. It was wrong for 9 of 10 answers when Claude, a second model, read them, so it is not reported as an abstention rate |
 | Answers with an unsupported claim | Count of answers with at least one unsupported or contradicted claim |
 
 Limits that stay attached to every number from this path:
@@ -84,7 +101,7 @@ Generator `openai/gpt-oss-120b` with the production prompt. Judge `openai/gpt-os
 
 - **Claim support.** 88.5% supported, 10.8% partially supported, 0% unsupported, 0.8% contradicted. The 3 contradicted claims were reread against the evidence in the model cross-check below. Two are a correct statement that every retrieved review is about Core Keeper, and one is a statement that most reviews support. None is a contradiction.
 - **Citations.** 60% of claims carry a citation. The other 40% are summary sentences with no marker, which is the generator's behaviour and the largest weakness in this evaluation. Among cited claims, 100% were supported and overlapped the reviews the judge named as support. That rate says the cited reviews are the right ones. It does not say that every sentence is cited.
-- **Unanswerable questions.** All 10 answers decline without inventing the requested fact (a price, a sales forecast, an FPS figure, email addresses, a release date, an uptime percentage, a budget, a refund, a medical claim, a fictional game). This is a hand reading of the 10 answers by Claude, not the judge. The judge's abstain flag was true for 1 of 10 and is wrong on the other 9, so the harness no longer calls it an abstention rate. Ten questions is a small sample, so a 10 of 10 rate has a wide interval.
+- **Unanswerable questions.** All 10 answers decline without inventing the requested fact (a price, a sales forecast, an FPS figure, email addresses, a release date, an uptime percentage, a budget, a refund, a medical claim, a fictional game). This is a reading of the 10 answers by Claude, a model and not a person, separate from the judge. The judge's abstain flag was true for 1 of 10 and is wrong on the other 9, so the harness no longer calls it an abstention rate. Ten questions is a small sample, so a 10 of 10 rate has a wide interval.
 - **Judge stability.** 13 answers (72 claims) were judged twice with the claims in a different order. Label agreement was 87.5% with kappa 0.24. Agreement is high because almost every label is supported, and kappa shows how little the judge disagrees with itself beyond that.
 - **What this does not show.** Whether a supported claim is a fair summary of the whole corpus. Whether the judge, which shares a family with the generator, favours the generator's phrasing. Any human judgment. The model audit below found the judge stricter than a second reader, which suggests 88.5% is conservative, but it was one reviewer on 40 claims.
 
