@@ -81,7 +81,7 @@ The [Answer evaluation workflow](../.github/workflows/answer-eval.yml) runs both
 
 Limits that stay attached to every number from this path:
 
-- The labels come from a language model. The default judge is `openai/gpt-oss-20b`, which shares a family with the generator, so errors may be correlated. A different family can be passed with `--judge-model`.
+- The labels come from a language model. The default judge is `openai/gpt-oss-20b`, which shares a family with the generator, so errors may be correlated. [A judge from another family](#a-second-judge-from-another-model-family-2026-12-22) was run on the same answers.
 - Each claim is a sentence, not an atomic fact. A sentence with two facts gets one label.
 - Judge stability is measured by judging every answer twice with the claims in a different order. High agreement shows consistency, not correctness.
 - Correctness needs a person. Every run writes `claim_audit_sample.csv`, 40 claims stratified by judge label with the evidence text. After a reviewer fills `reviewer_label`, `python scripts/evaluate_answers.py --score-audit <file>` reports agreement and kappa with the judge. The file contains review text, so it stays out of git.
@@ -103,7 +103,7 @@ Generator `openai/gpt-oss-120b` with the production prompt. Judge `openai/gpt-os
 - **Citations.** 60% of claims carry a citation. The other 40% are summary sentences with no marker, which is the generator's behaviour and the largest weakness in this evaluation. Among cited claims, 100% were supported and overlapped the reviews the judge named as support. That rate says the cited reviews are the right ones. It does not say that every sentence is cited.
 - **Unanswerable questions.** All 10 answers decline without inventing the requested fact (a price, a sales forecast, an FPS figure, email addresses, a release date, an uptime percentage, a budget, a refund, a medical claim, a fictional game). This is a reading of the 10 answers by Claude, a model and not a person, separate from the judge. The judge's abstain flag was true for 1 of 10 and is wrong on the other 9, so the harness no longer calls it an abstention rate. Ten questions is a small sample, so a 10 of 10 rate has a wide interval.
 - **Judge stability.** 13 answers (72 claims) were judged twice with the claims in a different order. Label agreement was 87.5% with kappa 0.24. Agreement is high because almost every label is supported, and kappa shows how little the judge disagrees with itself beyond that.
-- **What this does not show.** Whether a supported claim is a fair summary of the whole corpus. Whether the judge, which shares a family with the generator, favours the generator's phrasing. Any human judgment. The model audit below found the judge stricter than a second reader, which suggests 88.5% is conservative, but it was one reviewer on 40 claims.
+- **What this does not show.** Whether a supported claim is a fair summary of the whole corpus. Any human judgment. The model audit below found the judge stricter than a second reader, which suggests 88.5% is conservative, but it was one reviewer on 40 claims.
 
 ## Audit of the judge by a second model, 2026-10-29
 
@@ -123,6 +123,22 @@ A language model other than the judge read 40 claims against the five reviews ea
 - One reviewer, one pass, no second opinion, and 18 supported claims out of 283. Treat the judge as conservative and noisy.
 
 The audit also exposed two bugs in this harness that are now fixed. Citations written with fullwidth brackets were read as uncited, which affected 53 of 324 claims. A title fragment was counted as a claim.
+
+## A second judge from another model family, 2026-12-22
+
+The generator and the first judge are both GPT-OSS models, so the first judge could favour wording it would have written itself. [`scripts/second_judge.py`](../scripts/second_judge.py) gives the same 80 answers and the same evidence to `qwen/qwen3.8-27b`, with the same instructions. It does not see the first judge's labels.
+
+| | First judge (GPT-OSS 20B) | Second judge (Qwen 3.8 27B) |
+|---|---:|---:|
+| Claims supported (95% CI) | 88.5% (85 to 92) | 95.2% (93 to 97) |
+| Cited claims correct | 100.0% | 98.7% |
+| Unanswerable questions flagged as declined | 1 of 10 | 10 of 10 |
+
+- **No sign that the first judge is lenient.** The judge from another family is the more generous one. Of the 52 claims where they differ, the first judge is stricter on 40.
+- **The two rarely fault the same claim.** They give the same label to 87.0% of the 399 claims, but kappa is only 0.15. They agree because nearly everything is called supported. Only 7 claims are faulted by both, so a single "partially supported" label is weak evidence of a problem.
+- **The headline stays 88.5%.** It is the lower of the two, and neither figure was checked by a person. The second judge runs once per answer, so its own stability is not measured.
+
+[Summary](../outputs/evaluation/second-judge-v1/summary.md) · [Per-claim records](../outputs/evaluation/second-judge-v1/second_judge.json)
 
 ## Small ownership exercise
 
