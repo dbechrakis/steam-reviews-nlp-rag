@@ -105,3 +105,8 @@ Edited the free-text `authoring` description in `evaluation/benchmark.json`. All
 
 - Added BM25 and a rank-based hybrid as baselines (`src/steam_review_rag/keyword.py`, `scripts/compare_keyword_search.py`). One run on the pinned corpus with the pinned reranker, on CPU. The semantic side is read from the stored `baseline-v1` records and was not rerun.
 - Neither alternative is measurably better or worse on the 70 questions with a target game. The live search is unchanged. The holdout questions had been looked at before, so this is a comparison and not a fresh test.
+
+## Second judge from another family — 2026-12-22
+
+- `qwen/qwen3.8-27b` judged the 80 stored answers on GitHub Actions (run 51169162177), with no failures. The answers, the evidence and the first judge's labels were not changed.
+- It supports 95.2% of 399 claims against 88.5% for the first judge. They agree on 87.0% of labels with kappa 0.15, so the two seldom fault the same claims. Both are models, and no person has judged any claim yet.

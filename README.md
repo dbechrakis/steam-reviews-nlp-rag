@@ -13,7 +13,7 @@ The live explorer runs on free hosting and sleeps when nobody uses it. If it sho
 ## Results
 
 - **Sentiment:** fine-tuned DistilBERT reaches **0.887 macro F1** (92.9% accuracy) on games it never saw in training, ahead of TF-IDF, Word2Vec and Sentence-BERT.
-- **Answers stay close to the evidence:** an LLM judge rated **88.5%** of 399 answer claims as supported and none as unsupported.
+- **Answers stay close to the evidence:** an LLM judge rated **88.5%** of 399 answer claims as supported and none as unsupported. A [second judge from another model family](evaluation/README.md#a-second-judge-from-another-model-family-2026-12-22) rated 95.2%.
 - **Search cannot get worse silently:** a CI gate reruns an 80-question benchmark with the real models and blocks any change that lowers retrieval quality.
 - **Honest about the gaps:** 40% of claims carry no citation, and no person has audited the judge's labels yet. Plain keyword search [matches the semantic search](evaluation/README.md#would-plain-keyword-search-do-as-well) on this benchmark, because every question names its game.
 
