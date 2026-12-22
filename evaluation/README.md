@@ -30,6 +30,23 @@ The runner downloads/validates the pinned original artifacts, pins both model re
 
 Source-anchor recovery is intentionally a narrow diagnostic and can be low even when good alternative evidence is retrieved. This benchmark is source-informed and game-balanced rather than representative of live user traffic. Five comparisons per split give limited precision for subgroup estimates. Results do not establish current game quality, model factuality, sentiment accuracy or commercial impact.
 
+## Would plain keyword search do as well?
+
+On this benchmark, yes. [`scripts/compare_keyword_search.py`](../scripts/compare_keyword_search.py) gives each method 20 candidates and the same cross-encoder, which keeps five. The hybrid merges the semantic and keyword candidates by rank. Nothing was tuned: BM25 and the merge use their usual constants. Each cell is target-game precision@5 / coverage@5. The 10 questions about unavailable facts have no target and are left out.
+
+| Questions | Semantic, as deployed | Keyword (BM25) | Hybrid |
+|---|---|---|---|
+| One named game (20) | 93.0% / 95.0% | 92.0% / 100.0% | 93.0% / 100.0% |
+| A topic in one game (40) | 96.5% / 100.0% | 97.0% / 100.0% | 97.5% / 100.0% |
+| Two games compared (10) | 84.0% / 85.0% | 84.0% / 75.0% | 80.0% / 85.0% |
+| All (70) | 93.7% / 96.4% | 93.7% / 96.4% | 93.7% / 97.9% |
+
+- Against the deployed search, precision changes by −2.0 to +2.0 points with keywords and −1.4 to +1.7 points with the hybrid (95% intervals over questions). Both include zero, so the live search was not changed.
+- Every one of these questions names its game, which is the easy case for keywords. The benchmark has no question such as "a relaxing farming game after work", where the words of the review and of the question differ. It therefore does not show what the embeddings add. That needs new questions with relevance labels.
+- The known source review stays hard to find. It is among the 20 candidates for 2 of 40 topic questions with semantic search and 3 of 40 with either alternative.
+
+[Summary](../outputs/evaluation/keyword-v1/summary.json) · [Per-question records](../outputs/evaluation/keyword-v1/per_query.json)
+
 ## Answer generation and human adjudication
 
 The baseline run (`baseline-v1`) is retrieval-only. **It does not measure GPT-OSS claim support, citation correctness or abstention.** The generated run and its LLM-judged results are further down. No server-side Groq credential is available to this checkout.
