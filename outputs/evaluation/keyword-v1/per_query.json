@@ -1,0 +1,6512 @@
+[
+ {
+  "query_id": "game-01",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Portal 2?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "163525",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "164778",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "167486",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "165047",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163855",
+     "game_name": "Portal 2"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "162960",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163627",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163778",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "164448",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "164778",
+     "game_name": "Portal 2"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "162960",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "164778",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "167486",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163207",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "165047",
+     "game_name": "Portal 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-01-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about puzzle design in Portal 2?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "163078",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163487",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "167469",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162659",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163627",
+     "game_name": "Portal 2"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "163078",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "167469",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162659",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163627",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162960",
+     "game_name": "Portal 2"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "163078",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163487",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "167469",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162659",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163627",
+     "game_name": "Portal 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-01-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about cooperative play in Portal 2?",
+  "semantic": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "386677",
+     "game_name": "It Takes Two Friend's Pass"
+    },
+    {
+     "raw_row_id": "162942",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162725",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "166097",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163487",
+     "game_name": "Portal 2"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "163078",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162725",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163427",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162912",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "297368",
+     "game_name": "STAR WARS\u2122 Battlefront\u2122 II"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "163078",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "386677",
+     "game_name": "It Takes Two Friend's Pass"
+    },
+    {
+     "raw_row_id": "162942",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162725",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "166097",
+     "game_name": "Portal 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-02",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Hades?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "182865",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "184277",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "184317",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "184441",
+     "game_name": "Hades"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183227",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183697",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "186087",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "186286",
+     "game_name": "Hades"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183227",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183697",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "186087",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "182865",
+     "game_name": "Hades"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-02-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about combat in Hades?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "185288",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183105",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183456",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185896",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185827",
+     "game_name": "Hades"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "183601",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "184195",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "184905",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183227",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "186087",
+     "game_name": "Hades"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "184195",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185288",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "184905",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183105",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "186087",
+     "game_name": "Hades"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-02-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about story and characters in Hades?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "185766",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "183972",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "184226",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185270",
+     "game_name": "Hades"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "183972",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "186087",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185270",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "182712",
+     "game_name": "Hades"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "183972",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "186087",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185270",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "182712",
+     "game_name": "Hades"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-03",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Terraria?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "150466",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "152405",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "150716",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148324",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "150047",
+     "game_name": "Terraria"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "150066",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "150466",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147673",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147985",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "150491",
+     "game_name": "Terraria"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "150066",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "150466",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "150716",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148324",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148623",
+     "game_name": "Terraria"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-03-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about building in Terraria?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "148324",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "149179",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "149041",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "149157",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147914",
+     "game_name": "Terraria"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "148423",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "152405",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "149179",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147653",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "149041",
+     "game_name": "Terraria"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "148324",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148423",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "152405",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "149179",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147653",
+     "game_name": "Terraria"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-03-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about replayability in Terraria?",
+  "semantic": {
+   "target_game_precision_at_5": 0.6,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "150466",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148226",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148106",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "88628",
+     "game_name": "Noita"
+    },
+    {
+     "raw_row_id": "770172",
+     "game_name": "Europa Universalis IV"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "150466",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147938",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148226",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147908",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147495",
+     "game_name": "Terraria"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "150466",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147938",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "148226",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147908",
+     "game_name": "Terraria"
+    },
+    {
+     "raw_row_id": "147495",
+     "game_name": "Terraria"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-04",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Stardew Valley?",
+  "semantic": {
+   "target_game_precision_at_5": 0.0,
+   "target_game_coverage_at_5": 0.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "610442",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "609642",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "610775",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "612504",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "255419",
+     "game_name": "Core Keeper"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.2,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "610515",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "613796",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "611371",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "410363",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "610442",
+     "game_name": "Fields of Mistria"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.2,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "610515",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "611371",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "610442",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "609642",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "409501",
+     "game_name": "Stardew Valley"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-04-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about relaxing gameplay in Stardew Valley?",
+  "semantic": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "411672",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "412004",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "408726",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "367161",
+     "game_name": "DAVE THE DIVER"
+    },
+    {
+     "raw_row_id": "409124",
+     "game_name": "Stardew Valley"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "411672",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "409048",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "412004",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "367161",
+     "game_name": "DAVE THE DIVER"
+    },
+    {
+     "raw_row_id": "409124",
+     "game_name": "Stardew Valley"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "411672",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "412004",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "367161",
+     "game_name": "DAVE THE DIVER"
+    },
+    {
+     "raw_row_id": "409124",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "409501",
+     "game_name": "Stardew Valley"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-04-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about farming in Stardew Valley?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "411672",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "409501",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "410363",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "410890",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "413000",
+     "game_name": "Stardew Valley"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0.09090909090909091,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "411672",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "409501",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "613796",
+     "game_name": "Fields of Mistria"
+    },
+    {
+     "raw_row_id": "411003",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "409867",
+     "game_name": "Stardew Valley"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "411672",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "409501",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "410363",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "410890",
+     "game_name": "Stardew Valley"
+    },
+    {
+     "raw_row_id": "413000",
+     "game_name": "Stardew Valley"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-05",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Slay the Spire?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "476910",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "479284",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476663",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477182",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "478323",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476663",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476818",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "480832",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "476910",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "479284",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "478323",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476663",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477182",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-05-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about card combinations in Slay the Spire?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "476170",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477594",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476053",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "478323",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "476170",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477594",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476053",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "478323",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "476170",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477594",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476053",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "478323",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-05-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about difficulty in Slay the Spire?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "476053",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477130",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476890",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "478553",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477373",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "476053",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "478553",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477373",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476284",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "476053",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476890",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "478553",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "477373",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476284",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-06",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about ELDEN RING?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10702",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10426",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10715",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10366",
+     "game_name": "ELDEN RING"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "10769",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10426",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "12038",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10715",
+     "game_name": "ELDEN RING"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "10769",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10702",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10426",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10715",
+     "game_name": "ELDEN RING"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-06-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about exploration in ELDEN RING?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "11887",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10505",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "13099",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10715",
+     "game_name": "ELDEN RING"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "13099",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10715",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "11614",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "79537",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10505",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "13099",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10715",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "11614",
+     "game_name": "ELDEN RING"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-06-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about boss fights in ELDEN RING?",
+  "semantic": {
+   "target_game_precision_at_5": 0.4,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "10629",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "177932",
+     "game_name": "Sekiro\u2122: Shadows Die Twice - GOTY Edition"
+    },
+    {
+     "raw_row_id": "94769",
+     "game_name": "Lies of P"
+    },
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "93318",
+     "game_name": "Lies of P"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.6,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "10629",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "177932",
+     "game_name": "Sekiro\u2122: Shadows Die Twice - GOTY Edition"
+    },
+    {
+     "raw_row_id": "178156",
+     "game_name": "Sekiro\u2122: Shadows Die Twice - GOTY Edition"
+    },
+    {
+     "raw_row_id": "12038",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "10616",
+     "game_name": "ELDEN RING"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.4,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "10629",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "177932",
+     "game_name": "Sekiro\u2122: Shadows Die Twice - GOTY Edition"
+    },
+    {
+     "raw_row_id": "178156",
+     "game_name": "Sekiro\u2122: Shadows Die Twice - GOTY Edition"
+    },
+    {
+     "raw_row_id": "12038",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "94769",
+     "game_name": "Lies of P"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-07",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Valheim?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "207902",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "211426",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208030",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208176",
+     "game_name": "Valheim"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "207902",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209164",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "210584",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208032",
+     "game_name": "Valheim"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "207902",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "210584",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "211426",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208032",
+     "game_name": "Valheim"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-07-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about base building in Valheim?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "210406",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208019",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208178",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209976",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "207890",
+     "game_name": "Valheim"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "208032",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "207705",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "211237",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208019",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "210255",
+     "game_name": "Valheim"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "210406",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "207705",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "211237",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208019",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209976",
+     "game_name": "Valheim"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-07-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about survival in Valheim?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "208178",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209164",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208030",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "211426",
+     "game_name": "Valheim"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "209164",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208030",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208072",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "211796",
+     "game_name": "Valheim"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "208178",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209164",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "208030",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "211426",
+     "game_name": "Valheim"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-08",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Stellaris?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "563669",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559162",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559489",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559417",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "560005",
+     "game_name": "Stellaris"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "563669",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559162",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559489",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "563552",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "560545",
+     "game_name": "Stellaris"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "563669",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559162",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559489",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "560005",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "563552",
+     "game_name": "Stellaris"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-08-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about downloadable content in Stellaris?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559276",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "560432",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559162",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559457",
+     "game_name": "Stellaris"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559346",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "560432",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559162",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559489",
+     "game_name": "Stellaris"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559276",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559346",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "560432",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559162",
+     "game_name": "Stellaris"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-08-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about strategy in Stellaris?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559160",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "562550",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559276",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "563552",
+     "game_name": "Stellaris"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559346",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "562550",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "563552",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "563057",
+     "game_name": "Stellaris"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559346",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559160",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "562550",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "563552",
+     "game_name": "Stellaris"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-09",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Subnautica?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "302748",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "299217",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300019",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298905",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "302737",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "299291",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "302748",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "299217",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298507",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298137",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "302748",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "299217",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298507",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298137",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300019",
+     "game_name": "Subnautica"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-09-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about exploration in Subnautica?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "301189",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300329",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300810",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298050",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298749",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "301189",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300329",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "302748",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298050",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298749",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "301189",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300329",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300810",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298050",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298749",
+     "game_name": "Subnautica"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-09-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about atmosphere in Subnautica?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "302007",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300006",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "302087",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298749",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300329",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "299291",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298590",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298749",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300329",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298621",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "299291",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298590",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "302087",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298749",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "300329",
+     "game_name": "Subnautica"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-10",
+  "split": "development",
+  "category": "named_game",
+  "question": "What do player reviews say about Warframe?",
+  "semantic": {
+   "target_game_precision_at_5": 0.6,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "45519",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "46679",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "68918",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "43555",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "64998",
+     "game_name": "The First Descendant"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.4,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "68918",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "43555",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "66116",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "44454",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "67699",
+     "game_name": "The First Descendant"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.6,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "46679",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "68918",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "43555",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "66116",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "45727",
+     "game_name": "Warframe"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-10-1",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about grinding in Warframe?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "44843",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44789",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "47567",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "45833",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "48245",
+     "game_name": "Warframe"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "44214",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "45387",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44843",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44454",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "45018",
+     "game_name": "Warframe"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "44214",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44843",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44454",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44789",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "48245",
+     "game_name": "Warframe"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-10-2",
+  "split": "development",
+  "category": "game_topic",
+  "question": "What feedback do players give about combat in Warframe?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "44079",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44017",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "47917",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "47408",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44123",
+     "game_name": "Warframe"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "46576",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "45278",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44214",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44017",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "47917",
+     "game_name": "Warframe"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "45278",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44079",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "44017",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "47917",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "43682",
+     "game_name": "Warframe"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-11",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Cities: Skylines II?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "589322",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589394",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589746",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589820",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "592975",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "589135",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593682",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589746",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593712",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593508",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "589135",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589394",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589746",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589820",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593712",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-11-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about performance in Cities: Skylines II?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "593476",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589746",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589322",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593125",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589141",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "593476",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589746",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589141",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589800",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "590863",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "593476",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589746",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589141",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589800",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "590863",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-11-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about simulation in Cities: Skylines II?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "589141",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591796",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593682",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "592158",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591950",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "589141",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591796",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593682",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591316",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "592158",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "589141",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591796",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593682",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "592158",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589746",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-12",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Dragon's Dogma 2?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "74844",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75486",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75670",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75735",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "75670",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "79628",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "77628",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "76605",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "74844",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75486",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75670",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "77628",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-12-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about performance in Dragon's Dogma 2?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "75486",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75735",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75562",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "79694",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "75486",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75740",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "76605",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75001",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "75486",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75735",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "76605",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "76501",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-12-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about combat in Dragon's Dogma 2?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "78680",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75966",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75907",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75208",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "77623",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "75907",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "79728",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "77628",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "77128",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "78680",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75966",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75907",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "77623",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "75955",
+     "game_name": "Dragon's Dogma 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-13",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Fallout 76?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "441612",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443450",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440714",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "442824",
+     "game_name": "Fallout 76"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "441695",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "441612",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443450",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440714",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "442417",
+     "game_name": "Fallout 76"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "441695",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "441612",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443450",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440714",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-13-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about bugs in Fallout 76?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443422",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "441872",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "442633",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "442211",
+     "game_name": "Fallout 76"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440714",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "441012",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443422",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "445565",
+     "game_name": "Fallout 76"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440714",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "441012",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443422",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "441872",
+     "game_name": "Fallout 76"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-13-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about playing with friends in Fallout 76?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "441184",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "442824",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "444883",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "444443",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "444498",
+     "game_name": "Fallout 76"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "441184",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440856",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "444883",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443420",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "441184",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440856",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "442824",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "444883",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443420",
+     "game_name": "Fallout 76"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-14",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Frostpunk?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "542852",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "547070",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545163",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545173",
+     "game_name": "Frostpunk"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "624607",
+     "game_name": "shapez 2"
+    },
+    {
+     "raw_row_id": "543468",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "543542",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "542852",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "624607",
+     "game_name": "shapez 2"
+    },
+    {
+     "raw_row_id": "543468",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "543542",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "542852",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-14-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about difficulty in Frostpunk?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "543324",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "543542",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545522",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545380",
+     "game_name": "Frostpunk"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "543324",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544808",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545426",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544793",
+     "game_name": "Frostpunk"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "543324",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545426",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544793",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545522",
+     "game_name": "Frostpunk"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-14-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about moral choices in Frostpunk?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 1,
+   "anchor_reciprocal_rank": 0.3333333333333333,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "545426",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544310",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544038",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545173",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "543542",
+     "game_name": "Frostpunk"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "545426",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544310",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "543542",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545850",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 1,
+   "anchor_reciprocal_rank": 0.3333333333333333,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "545426",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544310",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "544038",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "545173",
+     "game_name": "Frostpunk"
+    },
+    {
+     "raw_row_id": "543542",
+     "game_name": "Frostpunk"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-15",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about 7 Days to Die?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "619474",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615750",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616090",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619730",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "615750",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616090",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615018",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615898",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615255",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "619474",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615750",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616090",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619730",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-15-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about survival in 7 Days to Die?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615825",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619474",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619730",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "618095",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "615018",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619444",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615283",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616050",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619474",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619730",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616050",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "618095",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-15-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about building in 7 Days to Die?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "619474",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619730",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615750",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616090",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615750",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616090",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615898",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "614873",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "619474",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "619730",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615750",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "616090",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-16",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Kenshi?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "802751",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804099",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804221",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805037",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "803385",
+     "game_name": "Kenshi"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "803006",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805768",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802719",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802298",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805048",
+     "game_name": "Kenshi"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "802751",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805037",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805768",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "803794",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802602",
+     "game_name": "Kenshi"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-16-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about freedom in Kenshi?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "806704",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802597",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805314",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805744",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "803231",
+     "game_name": "Kenshi"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "803481",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "806704",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802597",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805314",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802184",
+     "game_name": "Kenshi"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "803481",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "806704",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802597",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "805314",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802184",
+     "game_name": "Kenshi"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-16-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about difficulty in Kenshi?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "806124",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804099",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804194",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "803714",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802912",
+     "game_name": "Kenshi"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "804251",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804443",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804037",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "803481",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802244",
+     "game_name": "Kenshi"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "806124",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804251",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804194",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "802912",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "804443",
+     "game_name": "Kenshi"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-17",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Hogwarts Legacy?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357019",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "358527",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "359049",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357019",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "358527",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "356809",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357019",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "358527",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "356809",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-17-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about open-world exploration in Hogwarts Legacy?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "356756",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357770",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357359",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357948",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "356756",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357604",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "358680",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357948",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "356756",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "358680",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357770",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-17-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about combat in Hogwarts Legacy?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "358335",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360238",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "359049",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360997",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "357019",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "358335",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "356809",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360455",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357351",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "357019",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "358335",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360455",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360238",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357351",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-18",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Manor Lords?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760983",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756898",
+     "game_name": "Manor Lords"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760983",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756898",
+     "game_name": "Manor Lords"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760983",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756898",
+     "game_name": "Manor Lords"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-18-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about city building in Manor Lords?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756810",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760983",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "757715",
+     "game_name": "Manor Lords"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756850",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760983",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "757715",
+     "game_name": "Manor Lords"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756810",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756850",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760983",
+     "game_name": "Manor Lords"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-18-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about early-access limitations in Manor Lords?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756898",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "757528",
+     "game_name": "Manor Lords"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756898",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "757528",
+     "game_name": "Manor Lords"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "760020",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "756898",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "757528",
+     "game_name": "Manor Lords"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-19",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Monster Hunter: World?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235125",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233135",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235305",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "232696",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235125",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233135",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "232657",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "234903",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235125",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233135",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235305",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "232696",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-19-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about combat in Monster Hunter: World?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235125",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233035",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233737",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "234907",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0.058823529411764705,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235125",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233737",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233199",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "232696",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0.0625,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235125",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233737",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233199",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "232696",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-19-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about grinding in Monster Hunter: World?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0.14285714285714285,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "232676",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "237046",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "234165",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "236971",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "234183",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0.1,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "233737",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "234424",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "236954",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "235600",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0.1,
+   "anchor_in_pool": 1,
+   "top_5": [
+    {
+     "raw_row_id": "232676",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233737",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "236954",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "237046",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "game-20",
+  "split": "holdout",
+  "category": "named_game",
+  "question": "What do player reviews say about Company of Heroes 3?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "739504",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "740777",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742732",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742104",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "740777",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742732",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738535",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "739504",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "740777",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742732",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-20-1",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about campaign in Company of Heroes 3?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738635",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "741272",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742124",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738635",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "741272",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742124",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738635",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "741272",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742124",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "topic-20-2",
+  "split": "holdout",
+  "category": "game_topic",
+  "question": "What feedback do players give about multiplayer in Company of Heroes 3?",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738635",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "740777",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742124",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738635",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "740777",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742124",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": 0,
+   "anchor_reciprocal_rank": 0,
+   "anchor_in_pool": 0,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738635",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "740777",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "742124",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-01",
+  "split": "development",
+  "category": "comparison",
+  "question": "Compare player feedback on Portal 2 and Hades. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "167468",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "182563",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185896",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "185964",
+     "game_name": "Hades"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 0.5,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "162960",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163754",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162912",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163533",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "163585",
+     "game_name": "Portal 2"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "163754",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "162912",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "185869",
+     "game_name": "Hades"
+    },
+    {
+     "raw_row_id": "163585",
+     "game_name": "Portal 2"
+    },
+    {
+     "raw_row_id": "166647",
+     "game_name": "Portal 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-02",
+  "split": "development",
+  "category": "comparison",
+  "question": "Compare player feedback on Terraria and Stardew Valley. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 0.0,
+   "target_game_coverage_at_5": 0.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "255755",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "253184",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "256517",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "255088",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "256385",
+     "game_name": "Core Keeper"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.0,
+   "target_game_coverage_at_5": 0.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "256150",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "255848",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "254079",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "255755",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "253396",
+     "game_name": "Core Keeper"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.0,
+   "target_game_coverage_at_5": 0.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "256150",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "255755",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "253396",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "253184",
+     "game_name": "Core Keeper"
+    },
+    {
+     "raw_row_id": "253426",
+     "game_name": "Core Keeper"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-03",
+  "split": "development",
+  "category": "comparison",
+  "question": "Compare player feedback on Slay the Spire and ELDEN RING. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "10367",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "12479",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "480832",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "10367",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476440",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "477373",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "10367",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "476450",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "476440",
+     "game_name": "Slay the Spire"
+    },
+    {
+     "raw_row_id": "10807",
+     "game_name": "ELDEN RING"
+    },
+    {
+     "raw_row_id": "477373",
+     "game_name": "Slay the Spire"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-04",
+  "split": "development",
+  "category": "comparison",
+  "question": "Compare player feedback on Valheim and Stellaris. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "755654",
+     "game_name": "Sins of a Solar Empire II"
+    },
+    {
+     "raw_row_id": "560267",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "563552",
+     "game_name": "Stellaris"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "208032",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "209835",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "559069",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "209276",
+     "game_name": "Valheim"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "559862",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "755654",
+     "game_name": "Sins of a Solar Empire II"
+    },
+    {
+     "raw_row_id": "209835",
+     "game_name": "Valheim"
+    },
+    {
+     "raw_row_id": "560267",
+     "game_name": "Stellaris"
+    },
+    {
+     "raw_row_id": "559069",
+     "game_name": "Stellaris"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-05",
+  "split": "development",
+  "category": "comparison",
+  "question": "Compare player feedback on Subnautica and Warframe. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "299217",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "45727",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "46679",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "65803",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "302568",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.6,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "45278",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "66587",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "67342",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "302007",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "298749",
+     "game_name": "Subnautica"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.6,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "45278",
+     "game_name": "Warframe"
+    },
+    {
+     "raw_row_id": "66587",
+     "game_name": "The First Descendant"
+    },
+    {
+     "raw_row_id": "298137",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "299217",
+     "game_name": "Subnautica"
+    },
+    {
+     "raw_row_id": "114035",
+     "game_name": "Destiny 2"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-06",
+  "split": "holdout",
+  "category": "comparison",
+  "question": "Compare player feedback on Cities: Skylines II and Dragon's Dogma 2. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 0.5,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "589820",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589322",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591837",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591796",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593476",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "591316",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "590863",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "79728",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "591796",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "591243",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "589820",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "589322",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "79728",
+     "game_name": "Dragon's Dogma 2"
+    },
+    {
+     "raw_row_id": "591796",
+     "game_name": "Cities: Skylines II"
+    },
+    {
+     "raw_row_id": "593476",
+     "game_name": "Cities: Skylines II"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-07",
+  "split": "holdout",
+  "category": "comparison",
+  "question": "Compare player feedback on Fallout 76 and Frostpunk. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "440928",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "349400",
+     "game_name": "Fallout: New Vegas"
+    },
+    {
+     "raw_row_id": "443422",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "545302",
+     "game_name": "Frostpunk"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 0.5,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "440928",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440714",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "349400",
+     "game_name": "Fallout: New Vegas"
+    },
+    {
+     "raw_row_id": "441612",
+     "game_name": "Fallout 76"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 0.5,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "440928",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "440916",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "349400",
+     "game_name": "Fallout: New Vegas"
+    },
+    {
+     "raw_row_id": "441612",
+     "game_name": "Fallout 76"
+    },
+    {
+     "raw_row_id": "443422",
+     "game_name": "Fallout 76"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-08",
+  "split": "holdout",
+  "category": "comparison",
+  "question": "Compare player feedback on 7 Days to Die and Kenshi. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "615898",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "803714",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "806204",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "615255",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "802244",
+     "game_name": "Kenshi"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 0.5,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "615018",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615575",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615898",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "618095",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615963",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 0.8,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "615898",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "615963",
+     "game_name": "7 Days to Die"
+    },
+    {
+     "raw_row_id": "22969",
+     "game_name": "Once Human"
+    },
+    {
+     "raw_row_id": "803714",
+     "game_name": "Kenshi"
+    },
+    {
+     "raw_row_id": "614873",
+     "game_name": "7 Days to Die"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-09",
+  "split": "holdout",
+  "category": "comparison",
+  "question": "Compare player feedback on Hogwarts Legacy and Manor Lords. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360238",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "359049",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "357019",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "759300",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "761440",
+     "game_name": "Manor Lords"
+    },
+    {
+     "raw_row_id": "360957",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "357159",
+     "game_name": "Hogwarts Legacy"
+    },
+    {
+     "raw_row_id": "756898",
+     "game_name": "Manor Lords"
+    }
+   ]
+  }
+ },
+ {
+  "query_id": "compare-10",
+  "split": "holdout",
+  "category": "comparison",
+  "question": "Compare player feedback on Monster Hunter: World and Company of Heroes 3. Give evidence for both games.",
+  "semantic": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "739374",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "233864",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "742104",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "739504",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  },
+  "keyword": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "233035",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "232657",
+     "game_name": "Monster Hunter: World"
+    }
+   ]
+  },
+  "hybrid": {
+   "target_game_precision_at_5": 1.0,
+   "target_game_coverage_at_5": 1.0,
+   "anchor_hit_at_5": null,
+   "anchor_reciprocal_rank": null,
+   "anchor_in_pool": null,
+   "top_5": [
+    {
+     "raw_row_id": "743143",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "234334",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "738410",
+     "game_name": "Company of Heroes 3"
+    },
+    {
+     "raw_row_id": "232657",
+     "game_name": "Monster Hunter: World"
+    },
+    {
+     "raw_row_id": "738535",
+     "game_name": "Company of Heroes 3"
+    }
+   ]
+  }
+ }
+]

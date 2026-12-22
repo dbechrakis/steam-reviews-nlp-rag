@@ -100,3 +100,8 @@ Edited the free-text `authoring` description in `evaluation/benchmark.json`. All
 - `scripts/evaluate_retrieval.py` still writes the older note "the live app retains its existing model-ID defaults" into its manifest. That was true for the recorded runs. The file's hash is part of their provenance, so it was left as it is.
 - Two places said an answer reading was done "by hand". It was done by Claude, a model, and the text now says so.
 - Not rerun: the retrieval benchmark locally. The retrieval gate runs it with the real models on the pull request.
+
+## Keyword search as a baseline — 2026-12-22
+
+- Added BM25 and a rank-based hybrid as baselines (`src/steam_review_rag/keyword.py`, `scripts/compare_keyword_search.py`). One run on the pinned corpus with the pinned reranker, on CPU. The semantic side is read from the stored `baseline-v1` records and was not rerun.
+- Neither alternative is measurably better or worse on the 70 questions with a target game. The live search is unchanged. The holdout questions had been looked at before, so this is a comparison and not a fresh test.

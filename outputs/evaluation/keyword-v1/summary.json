@@ -1,0 +1,142 @@
+[
+ {
+  "category": "named_game",
+  "questions": 20,
+  "method": "semantic",
+  "precision": 0.93,
+  "coverage": 0.95,
+  "anchor_hit": null,
+  "anchor_in_pool": null
+ },
+ {
+  "category": "named_game",
+  "questions": 20,
+  "method": "keyword",
+  "precision": 0.9199999999999999,
+  "coverage": 1.0,
+  "anchor_hit": null,
+  "anchor_in_pool": null,
+  "precision_gain_95ci": [
+   -0.039999999999999994,
+   0.020000000000000007
+  ]
+ },
+ {
+  "category": "named_game",
+  "questions": 20,
+  "method": "hybrid",
+  "precision": 0.93,
+  "coverage": 1.0,
+  "anchor_hit": null,
+  "anchor_in_pool": null,
+  "precision_gain_95ci": [
+   -0.029999999999999992,
+   0.030000000000000006
+  ]
+ },
+ {
+  "category": "game_topic",
+  "questions": 40,
+  "method": "semantic",
+  "precision": 0.9650000000000001,
+  "coverage": 1.0,
+  "anchor_hit": 0.025,
+  "anchor_in_pool": 0.05
+ },
+ {
+  "category": "game_topic",
+  "questions": 40,
+  "method": "keyword",
+  "precision": 0.97,
+  "coverage": 1.0,
+  "anchor_hit": 0.0,
+  "anchor_in_pool": 0.075,
+  "precision_gain_95ci": [
+   -0.019999999999999997,
+   0.034999999999999996
+  ]
+ },
+ {
+  "category": "game_topic",
+  "questions": 40,
+  "method": "hybrid",
+  "precision": 0.975,
+  "coverage": 1.0,
+  "anchor_hit": 0.025,
+  "anchor_in_pool": 0.075,
+  "precision_gain_95ci": [
+   0.0,
+   0.030000000000000006
+  ]
+ },
+ {
+  "category": "comparison",
+  "questions": 10,
+  "method": "semantic",
+  "precision": 0.8400000000000001,
+  "coverage": 0.85,
+  "anchor_hit": null,
+  "anchor_in_pool": null
+ },
+ {
+  "category": "comparison",
+  "questions": 10,
+  "method": "keyword",
+  "precision": 0.8400000000000001,
+  "coverage": 0.75,
+  "anchor_hit": null,
+  "anchor_in_pool": null,
+  "precision_gain_95ci": [
+   -0.06000000000000002,
+   0.059999999999999984
+  ]
+ },
+ {
+  "category": "comparison",
+  "questions": 10,
+  "method": "hybrid",
+  "precision": 0.8,
+  "coverage": 0.85,
+  "anchor_hit": null,
+  "anchor_in_pool": null,
+  "precision_gain_95ci": [
+   -0.1,
+   0.0
+  ]
+ },
+ {
+  "category": "all",
+  "questions": 70,
+  "method": "semantic",
+  "precision": 0.937142857142857,
+  "coverage": 0.9642857142857143,
+  "anchor_hit": 0.025,
+  "anchor_in_pool": 0.05
+ },
+ {
+  "category": "all",
+  "questions": 70,
+  "method": "keyword",
+  "precision": 0.937142857142857,
+  "coverage": 0.9642857142857143,
+  "anchor_hit": 0.0,
+  "anchor_in_pool": 0.075,
+  "precision_gain_95ci": [
+   -0.019999999999999997,
+   0.02
+  ]
+ },
+ {
+  "category": "all",
+  "questions": 70,
+  "method": "hybrid",
+  "precision": 0.937142857142857,
+  "coverage": 0.9785714285714285,
+  "anchor_hit": 0.025,
+  "anchor_in_pool": 0.075,
+  "precision_gain_95ci": [
+   -0.014285714285714285,
+   0.017142857142857144
+  ]
+ }
+]
