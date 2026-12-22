@@ -11,9 +11,10 @@ from pathlib import Path
 import streamlit as st
 from dotenv import load_dotenv
 
-from steam_review_rag.artifacts import ensure_artifacts
+from steam_review_rag.answer_guard import LIMIT_MESSAGE, AnswerGuard, DailyLimitReached
 from steam_review_rag.diagnostics import generation_diagnostic
 from steam_review_rag.retrieval import SteamReviewRAG
+from steam_review_rag.serving import load_serving_backend
 
 ANSWER_MODEL_LABEL = "GPT-OSS 120B"
 ANSWER_MODEL_ID = "openai/gpt-oss-120b"
@@ -22,9 +23,13 @@ ANSWER_MODEL_ID = "openai/gpt-oss-120b"
 @st.cache_resource(show_spinner="Loading the local retrieval index…")
 def load_backend(project_dir: str) -> SteamReviewRAG:
     """Ensure and cache the retrieval backend for one project directory."""
-    root = Path(project_dir)
-    ensure_artifacts(root)
-    return SteamReviewRAG.load(root)
+    return load_serving_backend(Path(project_dir))
+
+
+@st.cache_resource
+def load_answer_guard() -> AnswerGuard:
+    """One guard for all visitors of this app process."""
+    return AnswerGuard()
 
 
 def get_api_key(project_dir: Path) -> str | None:
@@ -181,12 +186,13 @@ def main(project_dir: Path) -> None:
             )
             if key:
                 try:
-                    answer = backend.generate_answer(
+                    answer = load_answer_guard().answer(
                         question,
-                        evidence,
-                        key,
-                        ANSWER_MODEL_ID,
+                        evidence["review"],
+                        lambda: backend.generate_answer(question, evidence, key, ANSWER_MODEL_ID),
                     )
+                except DailyLimitReached:
+                    st.warning(LIMIT_MESSAGE)
                 except Exception as exc:
                     st.warning(generation_diagnostic(exc, ANSWER_MODEL_ID))
 

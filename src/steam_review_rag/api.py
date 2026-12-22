@@ -6,7 +6,6 @@ between the two. Heavy model imports happen at startup, not at import, which kee
 contract tests free of torch and model downloads.
 """
 
-import json
 import logging
 import os
 import threading
@@ -22,6 +21,7 @@ from fastapi.responses import RedirectResponse
 from pydantic import BaseModel, ConfigDict, Field, field_validator
 
 from steam_review_rag import __version__
+from steam_review_rag.answer_guard import LIMIT_MESSAGE, AnswerGuard, DailyLimitReached
 from steam_review_rag.diagnostics import generation_diagnostic
 from steam_review_rag.evaluation import citation_metrics
 
@@ -41,16 +41,10 @@ class Backend(Protocol):
 
 
 def load_default_backend() -> Backend:
-    """Verify the pinned artifacts, load the index and warm both models."""
-    from steam_review_rag.artifacts import ensure_artifacts
-    from steam_review_rag.retrieval import SteamReviewRAG
+    """Load the pinned index and warm both models."""
+    from steam_review_rag.serving import load_serving_backend
 
-    ensure_artifacts(PROJECT_DIR)
-    backend = SteamReviewRAG.load(PROJECT_DIR)
-    # Serve the exact model revisions the retrieval benchmark (and its CI gate) measured.
-    benchmark = PROJECT_DIR / "evaluation" / "benchmark.json"
-    if benchmark.exists():
-        backend.config.update(json.loads(benchmark.read_text())["model_revisions"])
+    backend = load_serving_backend(PROJECT_DIR)
     backend.retrieve_and_rerank("warm up the encoder and reranker", 1)
     return backend
 
@@ -95,7 +89,7 @@ class CitationCheck(BaseModel):
 
 class AnswerResponse(SearchResponse):
     answer: str | None
-    generation_status: Literal["generated", "not_configured", "failed"]
+    generation_status: Literal["generated", "not_configured", "failed", "daily_limit"]
     diagnostic: str | None = None
     citation_check: CitationCheck = Field(
         description="Checks that bracket citations point at supplied evidence; not that claims are supported"
@@ -137,6 +131,7 @@ def create_app(backend_factory=load_default_backend) -> FastAPI:
         app.state.backend = backend_factory()
         app.state.startup_seconds = time.perf_counter() - started
         app.state.cache = RetrievalCache()
+        app.state.answer_guard = AnswerGuard()
         # Torch inference is CPU-bound; one request at a time keeps latency predictable.
         app.state.inference_lock = threading.Lock()
         yield
@@ -230,10 +225,16 @@ def create_app(backend_factory=load_default_backend) -> FastAPI:
         if key:
             started = time.perf_counter()
             try:
-                text = request.app.state.backend.generate_answer(
-                    payload.question, evidence, key.strip(), ANSWER_MODEL_ID
+                text = request.app.state.answer_guard.answer(
+                    payload.question,
+                    evidence["review"],
+                    lambda: request.app.state.backend.generate_answer(
+                        payload.question, evidence, key.strip(), ANSWER_MODEL_ID
+                    ),
                 )
                 status = "generated"
+            except DailyLimitReached:
+                status, diagnostic = "daily_limit", LIMIT_MESSAGE
             except Exception as error:  # noqa: BLE001 - evidence stays available on any provider failure
                 status, diagnostic = "failed", generation_diagnostic(error, ANSWER_MODEL_ID)
             generation_ms = (time.perf_counter() - started) * 1000

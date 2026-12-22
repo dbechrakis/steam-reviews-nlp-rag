@@ -17,8 +17,8 @@ flowchart TD
 
 | Surface | Entry point | Shares |
 |---|---|---|
-| Streamlit app | `deploy/streamlit_app.py` | `SteamReviewRAG`, prompting, diagnostics |
-| REST API | `steam_review_rag.api:app` (Docker image) | the same backend object, plus pinned benchmark model revisions and an LRU result cache |
+| Streamlit app | `deploy/streamlit_app.py` | `load_serving_backend` (`SteamReviewRAG` with the benchmark's model revisions), prompting, diagnostics |
+| REST API | `steam_review_rag.api:app` (Docker image) | the same loader, plus an LRU result cache |
 
 ## Runtime contracts
 
