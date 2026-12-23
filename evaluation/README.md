@@ -76,7 +76,7 @@ The [Answer evaluation workflow](../.github/workflows/answer-eval.yml) runs both
 |---|---|
 | Supported rate | Claims labelled supported over all claims, with a bootstrap interval that resamples answers |
 | Cited claims correct | Among claims that carry a citation, the share that are supported and cite at least one review the judge named as support |
-| Judge abstain flag | The judge's own call on whether an answer declines. It was wrong for 9 of 10 answers when Claude, a second model, read them, so it is not reported as an abstention rate |
+| Judge abstain flag | The judge's own call on whether an answer declines. It was wrong for 9 of 10 answers when a second language model read them, so it is not reported as an abstention rate |
 | Answers with an unsupported claim | Count of answers with at least one unsupported or contradicted claim |
 
 Limits that stay attached to every number from this path:
@@ -101,13 +101,13 @@ Generator `openai/gpt-oss-120b` with the production prompt. Judge `openai/gpt-os
 
 - **Claim support.** 88.5% supported, 10.8% partially supported, 0% unsupported, 0.8% contradicted. The 3 contradicted claims were reread against the evidence in the model cross-check below. Two are a correct statement that every retrieved review is about Core Keeper, and one is a statement that most reviews support. None is a contradiction.
 - **Citations.** 60% of claims carry a citation. The other 40% are summary sentences with no marker, which is the generator's behaviour and the largest weakness in this evaluation. Among cited claims, 100% were supported and overlapped the reviews the judge named as support. That rate says the cited reviews are the right ones. It does not say that every sentence is cited.
-- **Unanswerable questions.** All 10 answers decline without inventing the requested fact (a price, a sales forecast, an FPS figure, email addresses, a release date, an uptime percentage, a budget, a refund, a medical claim, a fictional game). This is a reading of the 10 answers by Claude, a model and not a person, separate from the judge. The judge's abstain flag was true for 1 of 10 and is wrong on the other 9, so the harness no longer calls it an abstention rate. Ten questions is a small sample, so a 10 of 10 rate has a wide interval.
+- **Unanswerable questions.** All 10 answers decline without inventing the requested fact (a price, a sales forecast, an FPS figure, email addresses, a release date, an uptime percentage, a budget, a refund, a medical claim, a fictional game). This is a reading of the 10 answers by a language model and not a person, separate from the judge. The judge's abstain flag was true for 1 of 10 and is wrong on the other 9, so the harness no longer calls it an abstention rate. Ten questions is a small sample, so a 10 of 10 rate has a wide interval.
 - **Judge stability.** 13 answers (72 claims) were judged twice with the claims in a different order. Label agreement was 87.5% with kappa 0.24. Agreement is high because almost every label is supported, and kappa shows how little the judge disagrees with itself beyond that.
 - **What this does not show.** Whether a supported claim is a fair summary of the whole corpus. Any human judgment. The model audit below found the judge stricter than a second reader, which suggests 88.5% is conservative, but it was one reviewer on 40 claims.
 
 ## Audit of the judge by a second model, 2026-10-29
 
-A language model other than the judge read 40 claims against the five reviews each answer saw and labelled them with the same four labels. The sample was stratified by judge label, so it over-represents rare labels and its agreement figures do not describe all claims. Labels, reasons and the agreement file are in [`audit/`](audit/claim_audit_v1.csv). The reviewer was Claude, not a person, so this is a cross-check and not the human audit.
+A language model other than the judge read 40 claims against the five reviews each answer saw and labelled them with the same four labels. The sample was stratified by judge label, so it over-represents rare labels and its agreement figures do not describe all claims. Labels, reasons and the agreement file are in [`audit/`](audit/claim_audit_v1.csv). The reviewer was a language model, not a person, so this is a cross-check and not the human audit.
 
 | Judge label | Claims audited | Reviewer agreed |
 |---|---:|---:|
